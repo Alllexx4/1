@@ -89,6 +89,8 @@ https://fs.uplink.kz/bober/mono.m3u8?token=onlinetv
 http://s7.merlive.am/BoxTV/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="BoksTV.ru@SD",Boks TV (576p)
 http://stream.mcquack.net/154/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-id="Bollywood.ru@HD",Bollywood HD (1080p)
+http://185.121.1.163:8083/Bollywood/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Bollywood.ru@HD",Bollywood HD (576p)
 http://176.118.197.101/Bollywood_HD/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="BRIDGE.ru@SD",BRIDGE (576p)
@@ -521,6 +523,8 @@ https://stream8.cinerama.uz/1038/tracks-v1a1/mono.m3u8
 http://s7.merlive.am/oxotairibalka/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Okhotairybalka.ru@SD",Okhota i rybalka (576p)
 http://stream.mcquack.net/155/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-id="Okhotairybalka.ru@SD",Okhota i rybalka (576p)
+http://185.121.1.163:8083/OhotaRybalka/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="OkkoFutbol.ru@SD",Okko Futbol (576p)
 http://178.124.179.122:8080/Setanta1/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Oplot2.ru@SD",Oplot 2 (720p) [Geo-blocked]
@@ -855,6 +859,8 @@ http://flussonic.linkintel.ru/tvc/index.m3u8
 https://fs.uplink.kz/tvc/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="TVCentr.ru@SD",TV Centr (576p)
 https://stream8.cinerama.uz/1025/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Россия" tvg-id="TVCentr.ru@SD",TV Centr (576p)
+https://stitch.teletarget.ru/vintera/tvcsd/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="TVCentrInternational.ru@SD",TV Centr International (576p)
 https://stream8.cinerama.uz/1281/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="TVCentr.ru@SD",TV Centr SD (576p)
@@ -951,8 +957,6 @@ http://88.212.15.50/live/test_vremya/playlist.m3u8
 http://stream.mcquack.net/237/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Vremya.ru@SD",Vremya (576p)
 https://fs.uplink.kz/vremya/mono.m3u8?token=onlinetv
-#EXTINF:-1 group-title="Россия" tvg-id="YaltaTV.ru@SD",Yalta TV (480p) [Geo-blocked]
-http://195.26.83.96:7029/play/a006
 #EXTINF:-1 group-title="Россия" tvg-id="Yuvelirochka.ru@SD",Yuvelirochka (576p)
 http://s7.merlive.am/uvelirochka/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="ZagorodnayaZhizn.ru@SD",Zagorodnaya Zhizn (1080p)
@@ -1568,6 +1572,8 @@ http://188.113.190.12/329/index.m3u8
 http://stream.mcquack.net/104/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="IndiyskoyeKino.ru@SD",Indiyskoye Kino (576p)
 https://fs.uplink.kz/indiyskoe_kino/mono.m3u8?token=onlinetv
+#EXTINF:-1 group-title="Кино" tvg-id="IndiyskoyeKino.ru@SD",Indiyskoye Kino (576p)
+http://185.121.1.163:8083/IndiyskoeKino/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="Kino1.ua@SD",Kino 1 (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://stream.mcquack.net/395/index.m3u8
@@ -1713,6 +1719,8 @@ http://138.201.201.47/playlist.php?id=viasat_world
 http://stream.mcquack.net/110/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="vijuTV1000.ru@SD",viju TV1000 (576p)
 https://fs.uplink.kz/viju_tv1000/mono.m3u8?token=onlinetv
+#EXTINF:-1 group-title="Кино" tvg-id="vijuTV1000.ru@SD",viju TV1000 (576p)
+http://185.121.1.163:8083/TV1000/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="vijuTV1000action.ru@SD",viju TV1000 action (1080p)
 https://stream8.cinerama.uz/1225/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="vijuTV1000action.ru@SD",viju TV1000 action (576p)
@@ -1725,6 +1733,8 @@ https://stream8.cinerama.uz/1058/tracks-v1a1/mono.m3u8
 https://stream8.cinerama.uz/1059/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="vijuTV1000russkoe.ru@SD",viju TV1000 russkoe (576p)
 https://fs.uplink.kz/viju_tv1000_russkoe/mono.m3u8?token=onlinetv
+#EXTINF:-1 group-title="Кино" tvg-id="vijuTV1000russkoe.ru@SD",viju TV1000 russkoe (576p)
+http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="YesMoviesAction.il@SD",Yes Movies Action (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://stream.mcquack.net/380/index.m3u8
@@ -1854,6 +1864,8 @@ http://s7.merlive.am/TNTMusic/index.m3u8
 http://stream.mcquack.net/317/index.m3u8
 #EXTINF:-1 group-title="Музыка" tvg-id="FONMusic.ru@SD",FON Music (576p)
 https://stream8.cinerama.uz/1272/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Музыка" tvg-id="FONMusic.ru@SD",FON Music (576p)
+http://185.121.1.163:8083/THTMusic/index.m3u8
 #EXTINF:-1 group-title="Музыка" tvg-id="M2.ua@SD",M2 (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://stream.mcquack.net/330/index.m3u8
@@ -1906,6 +1918,8 @@ http://stream.mcquack.net/362/index.m3u8
 https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
 #EXTINF:-1 group-title="Музыка" tvg-id="RUTV.ru@SD",RU.TV (1080p)
 https://stream8.cinerama.uz/1202/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Музыка" tvg-id="RUTV.ru@SD",RU.TV (576p)
+http://185.121.1.163:8083/RuTV/index.m3u8
 #EXTINF:-1 group-title="Музыка" tvg-id="RUTVKids.ru@SD",RU.TV Kids (720p)
 https://rutvkids.ru/live/efir/index.m3u8
 #EXTINF:-1 group-title="Музыка" tvg-id="RUTV.ru@SD",RU.TV SD (576p)
@@ -2057,6 +2071,8 @@ https://live-evg10.tv360.bitel.com.pe/bitel/rt/playlist.m3u8
 http://31.148.48.15/RT_HD/index.m3u8
 #EXTINF:-1 group-title="Новости" tvg-id="RT.ru@HD",RT HD (1080p)
 https://wisewatchoott.wiseplayout.com/RT/master.m3u8
+#EXTINF:-1 group-title="Новости" tvg-id="RT.ru@HD",RT HD (1080p)
+http://186.33.57.100:8000/play/a2sl/index.m3u8
 #EXTINF:-1 group-title="Новости" tvg-id="RTGint.ru@SD",RTG int.
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a0bw
