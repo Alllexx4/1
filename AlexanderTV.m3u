@@ -799,6 +799,8 @@ http://31.148.5.241/kanal_19/index.m3u8
 http://176.118.197.101/THT/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="TNT.ru@SD",TNT (576p)
 http://flussonic.linkintel.ru/tnt/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-id="TNT.ru@SD",TNT (576p)
+https://streaming.thestream.cyou/live/38-req_offset_28000000-req_window_0k_v5.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="TNT.ru@HD",TNT HD (1080p)
 http://45.153.24.78/TNT/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="TNT.ru@HD",TNT HD (1080p)
@@ -1269,6 +1271,8 @@ http://46.32.176.50/natgeowild/index.m3u8
 #EXTINF:-1 group-title="Украина" tvg-id="Nauka.ua@SD",Nauka (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://stream.mcquack.net/403/index.m3u8
+#EXTINF:-1 group-title="Украина" tvg-id="NovosilkyTV.ua@SD",Novosilky TV (720p)
+https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8
 #EXTINF:-1 group-title="Украина" tvg-id="NovyiChannel.ua@SD",Novyi Channel (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://stream.mcquack.net/157/index.m3u8
@@ -1343,13 +1347,57 @@ https://ext.cdn.nashnet.tv/228.0.0.165/index.m3u8
 http://stream.mcquack.net/156/index.m3u8
 #EXTINF:-1 group-title="Украина" tvg-id="SuperPlus.ua@SD",Super+ (360p)
 http://dtv.vol.net.ua/super_plus/index.m3u8
-#EXTINF:-1 group-title="Украина" tvg-id="SuspilneKrym.ua@SD",Suspilne. Krym (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/436/index.m3u8
-#EXTINF:-1 group-title="Украина" tvg-id="SuspilneKultura.ua@SD",Suspilne. Kultura (1080p)
-http://stream.mcquack.net/435/index.m3u8
-#EXTINF:-1 group-title="Украина" tvg-id="SuspilneKyiv.ua@SD",Suspilne. Kyiv (360p)
-https://live-nstu.cdn-03.cosmonova.net.ua/mobile-app/main/nstu-kyiv/master.m3u8
+#EXTINF:-1 group-title="Украина" tvg-id="SuspilneCherkasy.ua@SD",Suspilne. Cherkasy [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/suspcherkasi-abr/playlist.m3u8
+#EXTINF:-1 group-title="Украина" tvg-id="SuspilneChernihiv.ua@SD",Suspilne. Chernihiv [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/suspilnechernigiv-abr/playlist.m3u8
+#EXTINF:-1 group-title="Украина" tvg-id="SuspilneChernivtsi.ua@SD",Suspilne. Chernivtsi [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/suspilnechernivci-abr/playlist.m3u8
+#EXTINF:-1 group-title="Украина" tvg-id="SuspilneDnipro.ua@SD",Suspilne. Dnipro [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/suspdnipro-abr/playlist.m3u8
+#EXTINF:-1 group-title="Украина" tvg-id="SuspilneDonbas.ua@SD",Suspilne. Donbas
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://138.201.201.47/playlist.php?id=suspilne-donbas
+#EXTINF:-1 group-title="Украина" tvg-id="SuspilneIvanoFrankivsk.ua@SD",Suspilne. Ivano-Frankivsk [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/suspfran-abr/playlist.m3u8
+#EXTINF:-1 group-title="Украина" tvg-id="SuspilneKharkiv.ua@SD",Suspilne. Kharkiv [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/suspharkiv-abr/playlist.m3u8
+#EXTINF:-1 group-title="Украина" tvg-id="SuspilneKherson.ua@SD",Suspilne. Kherson [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/uakherson-abr/playlist.m3u8
+#EXTINF:-1 group-title="Украина" tvg-id="SuspilneKhmelnytskyi.ua@SD",Suspilne. Khmelnytskyi [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/susphmel-abr/playlist.m3u8
+#EXTINF:-1 group-title="Украина" tvg-id="SuspilneKropyvnytskyi.ua@SD",Suspilne. Kropyvnytskyi [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/suspkrop-abr/playlist.m3u8
+#EXTINF:-1 group-title="Украина" tvg-id="SuspilneKrym.ua@SD",Suspilne. Krym [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/uakrim/playlist.m3u8
+#EXTINF:-1 group-title="Украина" tvg-id="SuspilneKultura.ua@SD",Suspilne. Kultura [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/kultura-abr/playlist.m3u8
+#EXTINF:-1 group-title="Украина" tvg-id="SuspilneKyiv.ua@SD",Suspilne. Kyiv [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/suspkyiv/playlist.m3u8
+#EXTINF:-1 group-title="Украина" tvg-id="SuspilneLutsk.ua@SD",Suspilne. Lutsk [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/suspluc-abr/playlist.m3u8
+#EXTINF:-1 group-title="Украина" tvg-id="SuspilneLviv.ua@SD",Suspilne. Lviv [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/susplviv/playlist.m3u8
+#EXTINF:-1 group-title="Украина" tvg-id="SuspilneMykolaiv.ua@SD",Suspilne. Mykolaiv [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/uam-abr/playlist.m3u8
+#EXTINF:-1 group-title="Украина" tvg-id="SuspilneOdesa.ua@SD",Suspilne. Odesa [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/uaod-abr/playlist.m3u8
+#EXTINF:-1 group-title="Украина" tvg-id="SuspilnePoltava.ua@SD",Suspilne. Poltava [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/susppoltava-abr/playlist.m3u8
+#EXTINF:-1 group-title="Украина" tvg-id="SuspilneRivne.ua@SD",Suspilne. Rivne [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/susprivne-abr/playlist.m3u8
+#EXTINF:-1 group-title="Украина" tvg-id="SuspilneSumy.ua@SD",Suspilne. Sumy [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/suspsumi-abr/playlist.m3u8
+#EXTINF:-1 group-title="Украина" tvg-id="SuspilneTernopil.ua@SD",Suspilne. Ternopil [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/suspternopil-abr/playlist.m3u8
+#EXTINF:-1 group-title="Украина" tvg-id="SuspilneUzhhorod.ua@SD",Suspilne. Uzhhorod [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/uazakar-abr/playlist.m3u8
+#EXTINF:-1 group-title="Украина" tvg-id="SuspilneVinnytsia.ua@SD",Suspilne. Vinnytsia (1080p) [Geo-blocked]
+https://cdn15.live-tv.cloud/suspvin/1080i/playlist.m3u8
+#EXTINF:-1 group-title="Украина" tvg-id="SuspilneZaporizhzhya.ua@SD",Suspilne. Zaporizhzhya [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/suspzapor-abr/playlist.m3u8
+#EXTINF:-1 group-title="Украина" tvg-id="SuspilneZhytomyr.ua@SD",Suspilne. Zhytomyr [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/suspzhito-abr/playlist.m3u8
 #EXTINF:-1 group-title="Украина" tvg-id="Svarozhychy.ua@SD",Svarozhychy (1080p)
 http://svarozhichi.cdn-03.cosmonova.net.ua/mobile-app/main/svarozhichi/master.m3u8
 #EXTINF:-1 group-title="Украина" tvg-id="SvitPlus.ua@SD",Svit+ (1080p)
@@ -1699,6 +1747,12 @@ https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8
 http://s7.merlive.am/starsinema/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="TV1000RussianKinoGlobal.ru@SD",TV1000 Russian Kino Global
 http://213.91.179.28:8000/play/a0bx
+#EXTINF:-1 group-title="Кино" tvg-id="TvoyeKinoAction.ua@SD",Tvoye Kino Action
+http://194.213.121.1:4321/udp/228.0.3.174:1234
+#EXTINF:-1 group-title="Кино" tvg-id="TvoyeKinoHit.ua@SD",Tvoye Kino Hit
+http://194.213.121.1:4321/udp/228.0.3.173:1234
+#EXTINF:-1 group-title="Кино" tvg-id="TvoyeKinoRelax.ua@SD",Tvoye Kino Relax
+http://194.213.121.1:4321/udp/228.0.3.175:1234
 #EXTINF:-1 group-title="Кино" tvg-id="VelvetEuropeanMovies.ru@HD",Velvet. European Movies (1080p)
 https://cdn.rostelekom-tv.xyz/live/LQ3j0n7j0Kq4OQm8.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="VelvetSovetskoeKino.ru@HD",Velvet. Sovetskoe Kino (1080p)
@@ -1831,9 +1885,8 @@ http://stream.mcquack.net/394/index.m3u8
 http://stream.mcquack.net/212/index.m3u8
 #EXTINF:-1 group-title="Спорт" tvg-id="Sportivnyy.ru@SD",Sportivnyy (1080p)
 https://live-3.otcnet.ru/sportivny/index.m3u8
-#EXTINF:-1 group-title="Спорт" tvg-id="SuspilneSport.ua@SD",Suspilne. Sport (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/444/index.m3u8
+#EXTINF:-1 group-title="Спорт" tvg-id="SuspilneSport.ua@SD",Suspilne. Sport [Geo-blocked]
+https://cdn15.live-tv.cloud/suspilne/sport-abr/playlist.m3u8
 #EXTINF:-1 group-title="Спорт" tvg-id="vijuPlusSport.ru@SD",viju+ Sport (1080p)
 https://stream8.cinerama.uz/1229/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Спорт" tvg-id="vijuPlusSport.ru@SD",viju+ Sport (576p)
