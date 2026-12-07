@@ -67,6 +67,46 @@ http://stream.mcquack.net/306/index.m3u8
 http://stream.mcquack.net/114/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="AnimalPlanet.ru@SD",Animal Planet (576p)
 http://s7.merlive.am/animalplanet/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-id="ANTENNAActionComedy.ru@HD",ANTENNA Action Comedy
+https://live.antenna-tv.com/komedii-boeviki/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-id="ANTENNAAdventure.ru@HD",ANTENNA Adventure
+https://live.antenna-tv.com/priklyucheniya/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-id="ANTENNAAmoral.ru@HD",ANTENNA Amoral
+https://live.antenna-tv.com/amoral/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-id="ANTENNAAnime.ru@HD",ANTENNA Anime
+https://live.antenna-tv.com/anime/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-id="ANTENNAChinaHongKong.ru@HD",ANTENNA China & Hong Kong
+https://live.antenna-tv.com/kitay/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-id="ANTENNAComedy.ru@HD",ANTENNA Comedy
+https://live.antenna-tv.com/komedii/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-id="ANTENNACrime.ru@HD",ANTENNA Crime
+https://live.antenna-tv.com/kriminal-film/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-id="ANTENNADetective.ru@HD",ANTENNA Detective
+https://live.antenna-tv.com/detektivy/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-id="ANTENNAEpicsLegends.ru@HD",ANTENNA Epics & Legends
+https://live.antenna-tv.com/epos/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-id="ANTENNAFamily.ru@HD",ANTENNA Family
+https://live.antenna-tv.com/dlya-semi/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-id="ANTENNAFantasy.ru@HD",ANTENNA Fantasy
+https://live.antenna-tv.com/fentezi/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-id="ANTENNAHollywoodClassics.ru@HD",ANTENNA Hollywood Classics
+https://live.antenna-tv.com/gollivud-klassika/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-id="ANTENNAHorror.ru@HD",ANTENNA Horror
+https://live.antenna-tv.com/uzhasy/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-id="ANTENNAHorrorComedy.ru@HD",ANTENNA Horror Comedy
+https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-id="ANTENNAMafiaGangsters.ru@HD",ANTENNA Mafia & Gangsters
+https://live.antenna-tv.com/mafiya/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-id="ANTENNAMonstersZombies.ru@HD",ANTENNA Monsters & Zombies
+https://live.antenna-tv.com/monstry/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-id="ANTENNANewReleases.ru@HD",ANTENNA New Releases
+https://live.antenna-tv.com/novinki/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-id="ANTENNANoir.ru@HD",ANTENNA Noir
+https://live.antenna-tv.com/noir/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-id="ANTENNAWar.ru@HD",ANTENNA War
+https://live.antenna-tv.com/voennye/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-id="ANTENNAWesterns.ru@HD",ANTENNA Westerns
+https://live.antenna-tv.com/vesterny/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Arsenal.ru@SD",Arsenal (576p)
 https://stream8.cinerama.uz/1414/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="AutoPlus.ru@SD",Auto Plus (1080p)
@@ -187,6 +227,8 @@ http://178.217.49.7/1/index.m3u8
 http://s7.merlive.am/pervyj/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="ChannelOneCIS.ru@SD",Channel One CIS (576p)
 https://fs.uplink.kz/perviy_kanal_sng/mono.m3u8?token=onlinetv
+#EXTINF:-1 group-title="Россия" tvg-id="ChannelOne.ru@Europa",Channel One Europa (1080p)
+https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="ChannelOne.ru@Europa",Channel One Europa (480p)
 https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="ChannelOne.ru@HD",Channel One HD (720p)
@@ -1531,9 +1573,6 @@ http://stream.mcquack.net/379/index.m3u8
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Израиль" tvg-id="KanEducational.il@SD",Kan Educational (720p)
 http://stream.mcquack.net/378/index.m3u8
-#EXTINF:-1 group-title="Израиль" tvg-id="Keshet12.il@SD",Keshet 12 (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/294/index.m3u8
 #EXTINF:-1 group-title="Израиль" tvg-id="Makan33.il@SD",Makan 33 (1080p)
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Израиль" tvg-id="Now14.il@SD",Now 14 (1080p)
@@ -1571,6 +1610,20 @@ http://stream.mcquack.net/46/index.m3u8
 http://stream.mcquack.net/377/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="4everCinema.ua@SD",4ever Cinema (1080p)
 http://stream.mcquack.net/258/index.m3u8
+#EXTINF:-1 group-title="Кино" tvg-id="ANTENNA2000sMovies.ru@HD",ANTENNA 2000s Movies
+https://live.antenna-tv.com/2000s/index.m3u8
+#EXTINF:-1 group-title="Кино" tvg-id="ANTENNA70sMovies.ru@HD",ANTENNA 70s Movies
+https://live.antenna-tv.com/70s/index.m3u8
+#EXTINF:-1 group-title="Кино" tvg-id="ANTENNA80sMovies.ru@HD",ANTENNA 80s Movies
+https://live.antenna-tv.com/80s/index.m3u8
+#EXTINF:-1 group-title="Кино" tvg-id="ANTENNADisasterMovies.ru@HD",ANTENNA Disaster Movies
+https://live.antenna-tv.com/katastrofy/index.m3u8
+#EXTINF:-1 group-title="Кино" tvg-id="ANTENNAGermanCinema.ru@HD",ANTENNA German Cinema
+https://live.antenna-tv.com/nemeckoe/index.m3u8
+#EXTINF:-1 group-title="Кино" tvg-id="ANTENNAHistoryMovies.ru@HD",ANTENNA History Movies
+https://live.antenna-tv.com/istoriya/index.m3u8
+#EXTINF:-1 group-title="Кино" tvg-id="ANTENNAKoreanCinema.ru@HD",ANTENNA Korean Cinema
+https://live.antenna-tv.com/koreyskoe/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="Cinema.ru@SD",Cinema
 http://catchup.videoline.ru/cinema/playlist.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="Cinema.ru@SD",Cinema (1080p)
@@ -1987,8 +2040,8 @@ https://stream.smotrim.ru/hls/fasttv02/playlist_3.m3u8
 https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8
 #EXTINF:-1 group-title="Музыка" tvg-id="UAMusic.ua@HD",UA Music (1080p)
 http://stream.mcquack.net/281/index.m3u8
-#EXTINF:-1 group-title="Детские" tvg-id="Hop.il@SD",Hop! (1080p)
-http://stream.mcquack.net/44/index.m3u8
+#EXTINF:-1 group-title="Детские" tvg-id="ANTENNAKids.ru@HD",ANTENNA Kids
+https://live.antenna-tv.com/detskoe/index.m3u8
 #EXTINF:-1 group-title="Детские" tvg-id="HopeChannelUkraine.ua@SD",Hope Channel Ukraine
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.0.172/index.m3u8
@@ -2036,6 +2089,10 @@ https://cdn15.live-tv.cloud/ua_infinitas_tv/news24-abr/playlist.m3u8
 https://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/playlist.m3u8
 #EXTINF:-1 group-title="Новости" tvg-id="360News.ru@SD",360° Новости (1080p)
 https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8
+#EXTINF:-1 group-title="Новости" tvg-id="ANTENNACartoons.ru@HD",ANTENNA Cartoons
+https://live.antenna-tv.com/multfilmy/index.m3u8
+#EXTINF:-1 group-title="Новости" tvg-id="ANTENNAMartialArts.ru@HD",ANTENNA Martial Arts
+https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
 #EXTINF:-1 group-title="Новости" tvg-id="ART.ru@SD",ART (576p)
 http://89.104.114.24:8080/art/index.m3u8
 #EXTINF:-1 group-title="Новости" tvg-id="ART.ru@SD",ART (576p)
@@ -2061,8 +2118,6 @@ https://dash4.antik.sk/live/test_uatv/playlist.m3u8
 https://freedom.cdn-01.cosmonova.net.ua/mobile-app/main/freedom/master.m3u8
 #EXTINF:-1 group-title="Новости" tvg-id="HalaTV.il@SD",Hala TV (1080p) [Not 24/7]
 https://stream.panet.com/edge/halaTV/playlist.m3u8
-#EXTINF:-1 group-title="Новости" tvg-id="i24NEWSFrench.il@SD",I24 News French (720p)
-https://bcovlive-a.akamaihd.net/41814196d97e433fb401c5e632d985e9/eu-central-1/5377161796001/playlist.m3u8
 #EXTINF:-1 group-title="Новости" tvg-id="i24NEWSHebrew.il@SD",I24 News Hebrew (1080p)
 https://i24newshebrew-cdn.encoders.immergo.tv/master.m3u8
 #EXTINF:-1 group-title="Новости" tvg-id="i24NEWSArabic.il@SD",i24NEWS Arabic (1080p)
@@ -2079,8 +2134,6 @@ https://i24newsfrench-cdn.encoders.immergo.tv/master.m3u8
 https://stream.irt.ua/memfs/8fac7cbb-3356-4a03-bb77-4439b727ebd2.m3u8
 #EXTINF:-1 group-title="Новости" tvg-id="KabbalahforthePeopleIsrael.il@SD",Kabbalah for the People (Israel) (504p) [Not 24/7]
 https://edge3.uk.kab.tv/live/tv66-heb-high/playlist.m3u8
-#EXTINF:-1 group-title="Новости" tvg-id="KnessetChannel.il@SD",Knesset Channel (480p) [Not 24/7]
-https://contact.gostreaming.tv/Knesset/myStream/playlist.m3u8
 #EXTINF:-1 group-title="Новости" tvg-id="KnessetChannel.il@SD",Knesset Channel (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://stream.mcquack.net/48/index.m3u8
