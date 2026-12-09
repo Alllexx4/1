@@ -1,6 +1,4 @@
 #EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/ru.xml,https://iptv-org.github.io/epg/guides/il.xml,https://iptv-org.github.io/epg/guides/ua.xml"
-#EXTINF:-1 group-title="Россия" tvg-id="red.ru@SD",.red (576p)
-http://5.188.159.128:8070/RED/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="red.ru@HD",.red HD (1080p)
 http://178.134.1.158:8081/red/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="2x2.ru@SD",2x2 (576i)
@@ -106,11 +104,7 @@ http://194.143.148.28:8080/RT_DOC/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="BRIDGE.ru@SD",BRIDGE (576p)
 http://58.147.140.106:8000/play/a0hw/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="BRIDGEClassic.ru@SD",BRIDGE Classic (576p)
-http://5.188.159.128:8070/Bridge_TV_Classic/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="BRIDGEClassic.ru@SD",BRIDGE Classic (576p)
 https://fs.uplink.kz/bridge_classic/mono.m3u8?token=onlinetv
-#EXTINF:-1 group-title="Россия" tvg-id="BRIDGEHits.ru@SD",BRIDGE Hits (576p)
-http://5.188.159.128:8070/Bridge_TV_Hits/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="BRIDGEJazz.ru@SD",BRIDGE Jazz (720p) [Geo-blocked]
 https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0a0390affe00013a80aa/720p.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="BRIDGERap.ru@SD",BRIDGE Rap (720p) [Geo-blocked]
@@ -367,8 +361,6 @@ http://flussonic.linkintel.ru/ntv/index.m3u8
 https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=2077050299&s=HSWg81JrQ3OqmwuWkEIDAQ&scheme=https
 #EXTINF:-1 group-title="Россия" tvg-id="NTV.ru@HD",NTV HD (1080p)
 https://cdn-dvr.ntv.ru/ntv0_hd/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="NTVMir.ru@SD",NTV Mir (576p)
-http://5.188.159.128:8070/ntvmir_TV/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="NTV.ru@SD",NTV SD (576p)
 http://45.153.24.78/NTV/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="NTV.ru@SD",NTV SD (576p)
@@ -661,8 +653,6 @@ http://178.134.1.158:8081/U/index.m3u8
 https://fs.uplink.kz/u/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="U.ru@SD",U (720p)
 https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ&scheme=https
-#EXTINF:-1 group-title="Россия" tvg-id="UDAR.ru@SD",UDAR (1080p)
-http://5.188.159.128:8070/udar/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="UnknownRussia.ru@HD",Unknown Russia HD (1080p)
 http://185.23.80.23:8080/NeizvestnayaRossia/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Usadba.ru@SD",Usadba (576p)
@@ -1223,8 +1213,6 @@ http://185.121.1.163:8083/Kinomiks/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="Kinopokaz.ru@SD",Kinopokaz (1080p)
 https://stream8.cinerama.uz/1057/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="Kinopremyera.ru@SD",Kinopremyera (1080p)
-http://5.188.159.128:8070/KINOPREMIERA/index.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="Kinopremyera.ru@SD",Kinopremyera (1080p)
 https://stream8.cinerama.uz/1207/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="Kinopremyera.ru@HD",Kinopremyera (1080p)
 http://185.121.1.163:8083/Kinopremyera/index.m3u8
@@ -1238,8 +1226,6 @@ http://185.121.1.163:8083/Kinosemya/index.m3u8
 https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Кино" tvg-id="Kinosvidanie.ru@SD",Kinosvidanie (1080p)
 https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="Kinosvidanie.ru@SD",Kinosvidanie (576p)
-http://5.188.159.128:8070/kinosvidanie/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="Kinosvidanie.ru@SD",Kinosvidanie (576p)
 https://fs.uplink.kz/kinosvidanie/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Кино" tvg-id="Kinouzhas.ru@SD",Kinouzhas (576p)
@@ -1348,8 +1334,8 @@ https://fs.uplink.kz/telekanal_khl/mono.m3u8?token=onlinetv
 https://fs.uplink.kz/khl_prime/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Спорт" tvg-id="MaincastSport.ua@SD",Maincast Sport
 srt://87.245.216.208:5001
-#EXTINF:-1 group-title="Спорт" tvg-id="MEGOGOSport.ua@SD",MEGOGO Sport (1080p)
-http://5.188.159.128:8070/megogo_sport/index.m3u8
+#EXTINF:-1 group-title="Спорт" tvg-id="MEGOGOSport.ua@SD",MEGOGO Sport
+http://194.213.121.1:4321/udp/228.0.0.19:1234
 #EXTINF:-1 group-title="Спорт" tvg-id="Sportivnyy.ru@SD",Sportivnyy (1080p)
 https://live-3.otcnet.ru/sportivny/index.m3u8
 #EXTINF:-1 group-title="Спорт" tvg-id="SuspilneSport.ua@SD",Suspilne. Sport [Geo-blocked]
@@ -1498,8 +1484,6 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/kneset/live.livx/playlist.m
 http://dmi3y-tv.online/hls/zabava/region/MAYK/CH_MAYKOP.m3u8
 #EXTINF:-1 group-title="Новости" tvg-id="Mir24.ru@SD",Mir 24 (1080p)
 https://stream8.cinerama.uz/1219/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Новости" tvg-id="Mir24.ru@SD",Mir 24 (576p)
-http://5.188.159.128:8070/mir_24/index.m3u8
 #EXTINF:-1 group-title="Новости" tvg-id="Mir.ru@HD",Mir HD (1080p) [Not 24/7]
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 #EXTINF:-1 group-title="Новости" tvg-id="Moskva24.ru@SD",Moskva 24 (1080p)
