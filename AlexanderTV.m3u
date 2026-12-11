@@ -529,6 +529,8 @@ https://fs.uplink.kz/telecafe/mono.m3u8?token=onlinetv
 https://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="TheExplorers.ru@SD",The Explorers (1080p)
 https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8
+#EXTINF:-1 group-title="Россия" tvg-id="TimelessDiziChannel.ru@SD",Timeless Dizi Channel
+https://allinonereborn2.online/xc/index.php?id=293310
 #EXTINF:-1 group-title="Россия" tvg-id="TNT.ru@SD",TNT (576p)
 http://31.148.5.241/kanal_19/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="TNT.ru@SD",TNT (576p)
@@ -1296,10 +1298,16 @@ https://ext.cdn.nashnet.tv/228.0.0.172/index.m3u8
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Детские" tvg-id="Multilandia.ru@SD",Multilandia (576p)
 https://fs.uplink.kz/multilandia/mono.m3u8?token=onlinetv
+#EXTINF:-1 group-title="Детские" tvg-id="NickJr.il@SD",Nick Jr.
+https://allinonereborn2.online/xc/index.php?id=260738
+#EXTINF:-1 group-title="Детские" tvg-id="Nickelodeon.il@SD",Nickelodeon
+https://allinonereborn2.online/xc/index.php?id=260737
 #EXTINF:-1 group-title="Детские" tvg-id="ShoppingLive.ru@SD",Shopping Live (576p) [Not 24/7]
 http://serv30.vintera.tv:8081/shoppinglive/shoppinglive_stream/playlist.m3u8
 #EXTINF:-1 group-title="Детские" tvg-id="ShoppingLive.ru@SD",Shopping Live (720p)
 https://nonmirya7cc.a.trbcdn.net/livemaster/tzrz5_sazlypl5ot.smil/playlist.m3u8
+#EXTINF:-1 group-title="Детские" tvg-id="TeenNick.il@SD",TeenNick
+https://allinonereborn2.online/xc/index.php?id=812449
 #EXTINF:-1 group-title="Детские" tvg-id="TiJi.ru@SD",TiJi (576p)
 http://flussonic.linkintel.ru/tiji/index.m3u8
 #EXTINF:-1 group-title="Детские" tvg-id="TiJi.ru@SD",TiJi (576p)
