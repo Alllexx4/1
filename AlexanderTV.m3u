@@ -475,6 +475,8 @@ https://stream.smotrim.ru/hls/fasttv01/playlist_2.m3u8
 https://stream.smotrim.ru/hls2/fasttv04/playlist_3.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Smotrim100Prazdnik.ru@SD",Smotrim 100% Prazdnik (720p)
 https://stream.smotrim.ru/hls/fasttv04/playlist_3.m3u8
+#EXTINF:-1 group-title="Россия" tvg-id="Smotrim100Serial.ru@SD",Smotrim 100% Serial (1080p)
+https://stream.smotrim.ru/hls3/fasttv10/playlist_1.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Smotrim100Talkshow.ru@SD",Smotrim 100% Talk-show (1080p)
 https://stream.smotrim.ru/hls2/fasttv09/playlist_3.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Solnce.ru@SD",Solnce (576p)
@@ -529,8 +531,6 @@ https://fs.uplink.kz/telecafe/mono.m3u8?token=onlinetv
 https://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="TheExplorers.ru@SD",The Explorers (1080p)
 https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="TimelessDiziChannel.ru@SD",Timeless Dizi Channel
-https://allinonereborn2.online/xc/index.php?id=293310
 #EXTINF:-1 group-title="Россия" tvg-id="TNT.ru@SD",TNT (576p)
 http://31.148.5.241/kanal_19/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="TNT.ru@SD",TNT (576p)
@@ -861,6 +861,8 @@ https://hls.xtvmedia.pp.ua:8443/hls/trk1tv.m3u8
 https://api-tv.ipnet.ua/api/v1/manifest/2118742505.m3u8
 #EXTINF:-1 group-title="Украина" tvg-id="PixelTV.ua@SD",Pixel TV (720p)
 https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8
+#EXTINF:-1 group-title="Украина" tvg-id="PLUSPLUS.ua@SD",PLUSPLUS
+http://194.213.121.1:4321/udp/228.0.3.61:1234
 #EXTINF:-1 group-title="Украина" tvg-id="PravdaTUTLviv.ua@SD",PravdaTUT Lviv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://138.201.201.47//playlist.php?id=pravda_lviv
@@ -1014,6 +1016,8 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/play
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Израиль" tvg-id="ArutzHaYeladim.il@SD",Arutz HaYeladim (720p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/kids_channel/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Израиль" tvg-id="Beautyz.il@SD",Beautyz
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/beautyz/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Израиль" tvg-id="Channel13.il@SD",Channel 13
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/reshet_13/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Израиль" tvg-id="Channel16.il@SD",Channel 16
@@ -1024,8 +1028,12 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/channel16/live.livx/playlis
 https://contact.gostreaming.tv/Con-11/index.m3u8
 #EXTINF:-1 group-title="Израиль" tvg-id="ComedyChannel.il@SD",Comedy Channel (1080p)
 https://d15ds134q59udk.cloudfront.net/out/v1/fbba879221d045598540ee783b140fe2/index.m3u8
+#EXTINF:-1 group-title="Израиль" tvg-id="DailyDramaChannel.il@SD",Daily Drama Channel
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/daily_drama/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Израиль" tvg-id="EconomyChannel.il@SD",Economy Channel (1080p)
 https://r.il.cdn-redge.media/livehls/oil/calcala-live/live/channel10/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Израиль" tvg-id="FOMO.il@SD",FOMO
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/fomo/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Израиль" tvg-id="Foody.il@SD",Foody (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/foody/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Израиль" tvg-id="Hidabroot.il@SD",Hidabroot (1080p)
@@ -1034,8 +1042,12 @@ https://cdn.cybercdn.live/HidabrootIL/Live97/playlist.m3u8
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Израиль" tvg-id="KanEducational.il@SD",Kan Educational
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan_edu/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Израиль" tvg-id="KaraokeChannel.il@SD",Karaoke Channel
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/karaoke/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Израиль" tvg-id="Keshet12.il@SD",Keshet 12
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/keshet_12/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Израиль" tvg-id="Logi.il@SD",Logi
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/logi/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Израиль" tvg-id="Makan33.il@SD",Makan 33 (1080p)
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Израиль" tvg-id="Now14.il@SD",Now 14 (1080p)
@@ -1050,6 +1062,8 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_doco/live.livx/playlist
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_edge/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Израиль" tvg-id="PatefonaTV.il@SD",Patefona TV (720p)
 https://tv.patefona.com/tv/live.m3u8
+#EXTINF:-1 group-title="Израиль" tvg-id="Pele.il@SD",Pele
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/hop_pele/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Израиль" tvg-id="RealityChannel.il@SD",Reality Channel
 https://d2dffl3588mvfk.cloudfront.net/out/v1/d8e15050ca4148aab0ee387a5e2eb46b/index_1.m3u8
 #EXTINF:-1 group-title="Израиль" tvg-id="Channel13.il@SD",Reshet 13 (720p)
@@ -1064,6 +1078,12 @@ https://d1yd8hohnldm33.cloudfront.net/out/v1/19dee23c2cc24f689bd4e1288661ee0c/in
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva_plus/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Израиль" tvg-id="VivaTelenovelas.il@SD",Viva Telenovelas (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Израиль" tvg-id="Yalduti.il@SD",Yalduti
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Израиль" tvg-id="YaldutiSongs.il@SD",Yalduti Songs
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti_songs/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Израиль" tvg-id="Yoyo.il@SD",Yoyo
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/yoyo/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="ANTENNA2000sMovies.ru@HD",ANTENNA 2000s Movies
 https://live.antenna-tv.com/2000s/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="ANTENNA70sMovies.ru@HD",ANTENNA 70s Movies
@@ -1100,6 +1120,8 @@ https://fs.uplink.kz/eurokino/mono.m3u8?token=onlinetv
 https://dash2.antik.sk/live/test_film_life_atktv/playlist.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="FilmUADrama.ua@SD",FilmUADrama
 https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8
+#EXTINF:-1 group-title="Кино" tvg-id="FreeTVMoviesFeelGood.il@SD",FreeTV Movies Feel Good
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="HorosheeKino.ru@SD",Horoshee Kino (720p)
 https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="IndiyskoyeKino.ru@SD",Indiyskoye Kino (576p)
@@ -1289,6 +1311,8 @@ https://stream.smotrim.ru/hls2/fasttv02/playlist_3.m3u8
 https://stream.smotrim.ru/hls/fasttv02/playlist_3.m3u8
 #EXTINF:-1 group-title="Музыка" tvg-id="SONGTVRussia.ru@SD",SONGTV Russia
 https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8
+#EXTINF:-1 group-title="Детские" tvg-id="APlusKids.il@SD",A+ Kids
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/a_plus/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Детские" tvg-id="ANTENNAKids.ru@HD",ANTENNA Kids
 https://live.antenna-tv.com/detskoe/index.m3u8
 #EXTINF:-1 group-title="Детские" tvg-id="HopeChannelUkraine.ua@SD",Hope Channel Ukraine
@@ -1298,16 +1322,10 @@ https://ext.cdn.nashnet.tv/228.0.0.172/index.m3u8
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Детские" tvg-id="Multilandia.ru@SD",Multilandia (576p)
 https://fs.uplink.kz/multilandia/mono.m3u8?token=onlinetv
-#EXTINF:-1 group-title="Детские" tvg-id="NickJr.il@SD",Nick Jr.
-https://allinonereborn2.online/xc/index.php?id=260738
-#EXTINF:-1 group-title="Детские" tvg-id="Nickelodeon.il@SD",Nickelodeon
-https://allinonereborn2.online/xc/index.php?id=260737
 #EXTINF:-1 group-title="Детские" tvg-id="ShoppingLive.ru@SD",Shopping Live (576p) [Not 24/7]
 http://serv30.vintera.tv:8081/shoppinglive/shoppinglive_stream/playlist.m3u8
 #EXTINF:-1 group-title="Детские" tvg-id="ShoppingLive.ru@SD",Shopping Live (720p)
 https://nonmirya7cc.a.trbcdn.net/livemaster/tzrz5_sazlypl5ot.smil/playlist.m3u8
-#EXTINF:-1 group-title="Детские" tvg-id="TeenNick.il@SD",TeenNick
-https://allinonereborn2.online/xc/index.php?id=812449
 #EXTINF:-1 group-title="Детские" tvg-id="TiJi.ru@SD",TiJi (576p)
 http://flussonic.linkintel.ru/tiji/index.m3u8
 #EXTINF:-1 group-title="Детские" tvg-id="TiJi.ru@SD",TiJi (576p)
@@ -1336,6 +1354,8 @@ http://185.121.1.163:8083/Avto24/index.m3u8
 http://cdn1.live-tv.od.ua:8081/bbb/bbbtv-abr/playlist.m3u8
 #EXTINF:-1 group-title="Новости" tvg-id="CartoonClassics.ru@SD",Cartoon Classics
 http://88.218.242.237:8001/Cartoon_Classics
+#EXTINF:-1 group-title="Новости" tvg-id="Channel24.il@SD",Channel 24
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/music24/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Новости" tvg-id="FREEDOM.ua@SD",FREEDOM (1080p)
 https://dash4.antik.sk/live/test_uatv/playlist.m3u8
 #EXTINF:-1 group-title="Новости" tvg-id="FREEDOM.ua@SD",Freedom (FREEДOM) (UATV) (720p)
