@@ -1018,6 +1018,8 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/pla
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/kids_channel/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Израиль" tvg-id="Baby.il@SD",Baby
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=904543
+#EXTINF:-1 group-title="Израиль" tvg-id="Baby.il@SD",Baby (1080p) [Geo-blocked]
+https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/baby_new/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Израиль" tvg-id="Beautyz.il@SD",Beautyz
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/beautyz/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Израиль" tvg-id="Channel13.il@SD",Channel 13
