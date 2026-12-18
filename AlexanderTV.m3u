@@ -391,6 +391,8 @@ http://176.118.197.101/Retro/index.m3u8
 https://live.chechensoft.ru/vainahtv/ngrp:vaynahtv_all/playlist.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Rus.ru@SD",Rus (576p)
 http://31.148.5.241/kanal_21/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-id="Russia1.ru@SD",Russia-1 (1080p)
+http://edge01.cdn.omxx.net/live/ru/ru/unit/rossiya_1_hd/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Russia1.ru@SD",Russia-1 (576p)
 http://31.148.5.241/kanal_2/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Russia1.ru@Plus1",Russia-1 +1 (1080p)
@@ -1014,6 +1016,10 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playl
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Израиль" tvg-id="5Stars.il@SD",5Stars (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Израиль" tvg-id="ArutzHaKochavim.il@SD",Arutz HaKochavim
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/starz/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Израиль" tvg-id="ArutzHaTeva.il@SD",Arutz HaTeva
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/teva_channel/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Израиль" tvg-id="ArutzHaYeladim.il@SD",Arutz HaYeladim (720p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/kids_channel/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Израиль" tvg-id="Baby.il@SD",Baby
@@ -1044,6 +1050,20 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/erez_nehederet/live.livx/pl
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/fomo/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Израиль" tvg-id="Foody.il@SD",Foody (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/foody/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Израиль" tvg-id="FreeTVComedy.il@SD",FreeTV Comedy
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_comedy/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Израиль" tvg-id="FreeTVComedy2.il@SD",FreeTV Comedy 2
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/comedy_2_channel/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Израиль" tvg-id="FreeTVDoco.il@SD",FreeTV Doco
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_doco/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Израиль" tvg-id="FreeTVDrama.il@SD",FreeTV Drama
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_drama/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Израиль" tvg-id="FreeTVFood.il@SD",FreeTV Food
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_cooking/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Израиль" tvg-id="FreeTVLifestyle.il@SD",FreeTV Lifestyle
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_lifestyle/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Израиль" tvg-id="FreeTVSeriesGlobal.il@SD",FreeTV Series Global
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_global/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Израиль" tvg-id="Hidabroot.il@SD",Hidabroot (1080p)
 https://cdn.cybercdn.live/HidabrootIL/Live97/playlist.m3u8
 #EXTINF:-1 group-title="Израиль" tvg-id="Kan11.il@SD",Kan 11 (1080p)
@@ -1134,8 +1154,24 @@ https://dash2.antik.sk/live/test_film_life_atktv/playlist.m3u8
 https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="FreeTVMovies10Stars.il@SD",FreeTV Movies 10 Stars
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Кино" tvg-id="FreeTVMoviesAction.il@SD",FreeTV Movies Action
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_action/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Кино" tvg-id="FreeTVMoviesComedy.il@SD",FreeTV Movies Comedy
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_comedy/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Кино" tvg-id="FreeTVMoviesDrama.il@SD",FreeTV Movies Drama
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_drama/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Кино" tvg-id="FreeTVMoviesFamily.il@SD",FreeTV Movies Family
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_family/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="FreeTVMoviesFeelGood.il@SD",FreeTV Movies Feel Good
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Кино" tvg-id="FreeTVMoviesHorror.il@SD",FreeTV Movies Horror
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_horror/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Кино" tvg-id="FreeTVMoviesIsraeli.il@SD",FreeTV Movies Israeli
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_israeli_movies/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Кино" tvg-id="FreeTVMoviesRomantic.il@SD",FreeTV Movies Romantic
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_romance/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Кино" tvg-id="FreeTVMoviesThriller.il@SD",FreeTV Movies Thriller
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_thriller/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="HorosheeKino.ru@SD",Horoshee Kino (720p)
 https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="IndiyskoyeKino.ru@SD",Indiyskoye Kino (576p)
@@ -1222,6 +1258,8 @@ https://fs.uplink.kz/viju_tv1000/mono.m3u8?token=onlinetv
 http://185.121.1.163:8083/TV1000/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="vijuTV1000action.ru@SD",viju TV1000 action (576p)
 https://fs.uplink.kz/viju_tv1000_action/mono.m3u8?token=onlinetv
+#EXTINF:-1 group-title="Кино" tvg-id="vijuTV1000action.ru@HD",viju TV1000 action HD (1080p)
+http://edge01.cdn.omxx.net/live/ru/ru/unit/tv1000_action_hd/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="vijuTV1000russkoe.ru@SD",viju TV1000 russkoe (576p)
 https://fs.uplink.kz/viju_tv1000_russkoe/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Кино" tvg-id="vijuTV1000russkoe.ru@SD",viju TV1000 russkoe (576p)
@@ -1286,6 +1324,8 @@ https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff09f290affe00013a80a9/720p.m3u8
 http://dancehits80.denvs.ru:8080/index.m3u8
 #EXTINF:-1 group-title="Музыка" tvg-id="FONMusic.ru@SD",FON Music (576p)
 http://185.121.1.163:8083/THTMusic/index.m3u8
+#EXTINF:-1 group-title="Музыка" tvg-id="FreeTVMusic.il@SD",FreeTV Music
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/music_channel/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Музыка" tvg-id="MegogoMusic.ua@SD",Megogo Music
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.2.214/index.m3u8
