@@ -948,6 +948,8 @@ http://92.253.233.136/uploads/playlist.m3u8
 https://stream.rai.ua/rai/stream.m3u8
 #EXTINF:-1 group-title="Украина" tvg-id="Televsesvit.ua@SD",Televsesvit (1080p)
 https://televsesvit.cdn-04.cosmonova.net.ua/hls/televsesvit_ua_hi/index.m3u8
+#EXTINF:-1 group-title="Украина" tvg-id="TET.ua@SD",TET (1080p)
+http://edge01.cdn.omxx.net/live/ua/ua/unit/tet/index.m3u8
 #EXTINF:-1 group-title="Украина" tvg-id="TISTV.ua@SD",TIS TV (720p)
 https://cdn10.live-tv.cloud/riood/tisod-abr/riood/tisod720/playlist.m3u8
 #EXTINF:-1 group-title="Украина" tvg-id="TRKIldana.ua@SD",TRK Ildana (720p)
