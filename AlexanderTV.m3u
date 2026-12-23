@@ -15,8 +15,6 @@ https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/0.m3u8
 https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="360.ru@SD",360° (576p) [Geo-blocked]
 https://streaming.thestream.cyou/live/7000.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="365daysTV.ru@SD",365 days TV (576p)
-https://fs.uplink.kz/365_dney/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="5minuttishiny.ru@SD",5 minut tishiny (1080p)
 https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="6TVGorlovka.ru@SD",6 TV Gorlovka (720p) [Geo-blocked]
@@ -81,12 +79,8 @@ http://178.134.1.158:8081/babytime/index.m3u8
 https://fs.uplink.kz/baby_time/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="Balabol.ru@SD",Balabol (1080p)
 https://cdn-dvr.ntv.ru/Balabol/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="BigPlanet.ru@SD",Big Planet (576p)
-https://fs.uplink.kz/big_planet/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="Bober.ru@SD",Bober (576p)
 http://88.212.15.50/live/test_bober/playlist.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="Bober.ru@SD",Bober (576p)
-https://fs.uplink.kz/bober/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="Bollywood.ru@HD",Bollywood HD (1080p)
 http://185.121.1.163:8083/Bollywood/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Bollywood.ru@HD",Bollywood HD (576p)
@@ -97,8 +91,6 @@ http://178.134.1.158:8081/BRIDGE/index.m3u8
 http://194.143.148.28:8080/RT_DOC/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="BRIDGE.ru@SD",BRIDGE (576p)
 http://58.147.140.106:8000/play/a0hw/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="BRIDGEClassic.ru@SD",BRIDGE Classic (576p)
-https://fs.uplink.kz/bridge_classic/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="BRIDGEJazz.ru@SD",BRIDGE Jazz (720p) [Geo-blocked]
 https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0a0390affe00013a80aa/720p.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="BRIDGERap.ru@SD",BRIDGE Rap (720p) [Geo-blocked]
@@ -125,8 +117,6 @@ http://flussonic.linkintel.ru/Karusel/index.m3u8
 https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Carousel.ru@Plus4",Carousel (720p)
 http://185.37.150.46/Karusel/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="CarouselInternational.ru@SD",Carousel International (576p)
-https://fs.uplink.kz/karusel/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="Channel10.ru@SD",Channel 10 (576i)
 https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https
 #EXTINF:-1 group-title="Россия" tvg-id="Channel12.ru@SD",Channel 12 (576p) [Geo-blocked]
@@ -140,8 +130,6 @@ http://31.148.5.241/kanal_5/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Channel5International.ru@SD",Channel 5 International (576i)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="Channel5International.ru@SD",Channel 5 International (576p)
-https://fs.uplink.kz/5_kanal/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="Channel8.ru@SD",Channel 8 (576p)
 http://45.11.139.43:8555/8kanal/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Channel8.ru@SD",Channel 8 (576p)
@@ -163,8 +151,6 @@ http://31.148.5.241/kanal_1/index.m3u8
 http://45.153.24.78/1TV/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="ChannelOne.ru@SD",Channel One (576p)
 http://178.217.49.7/1/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="ChannelOneCIS.ru@SD",Channel One CIS (576p)
-https://fs.uplink.kz/perviy_kanal_sng/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="ChannelOne.ru@Europa",Channel One Europa (1080p)
 https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="ChannelOne.ru@Europa",Channel One Europa (480p)
@@ -175,24 +161,16 @@ https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
 http://94.250.255.172/ptv/vitrina/ch.php?id=aHR0cHM6Ly9tZWRpYS5tZWRpYXZpdHJpbmEucnUvYmFsYW5jZXIvdjMvMXR2LzF0dmNoL3N0cmVhbXMuanNvbg
 #EXTINF:-1 group-title="Россия" tvg-id="Che.ru@SD",Che! (576p)
 http://flussonic.linkintel.ru/che/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="DaVinci.ru@SD",Da Vinci (576p)
-https://fs.uplink.kz/da_vinci/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="DetvoraPlus.ru@HD",Detvora+ (1080p)
 https://cdn.rostelekom-tv.xyz/live/WAYU4PTJ_VVz4wAQ.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="DomashnieZhivotnye.ru@SD",Domashnie Zhivotnye (576p)
-https://fs.uplink.kz/domashnie_zhivotnie/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="Domashniy.ru@SD",Domashniy (576p)
 http://31.148.5.241/kanal_14/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="Domashniy.ru@SD",Domashniy (576p)
-https://fs.uplink.kz/domashniy/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="Dorama.ru@SD",Dorama (576p)
 https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="DumaTV.ru@SD",Duma TV (720p)
 http://185.23.80.23:8080/DumaTV/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Enisey.ru@SD",Enisey (576p)
 http://tshift-1.telecoma.tv/enisei/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="EuropaPlusTV.ru@SD",Europa Plus TV (576p)
-https://fs.uplink.kz/europa_plus/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="FashionTV.ru@SD",FashionTV (1080p)
 http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="FONTV.ru@HD",FON TV (1080p)
@@ -203,8 +181,6 @@ https://fontvlive.mediacdn.ru/stream/fontv/playlist.m3u8
 http://31.148.5.241/kanal_16/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Friday.ru@SD",Friday! (576p)
 http://flussonic.linkintel.ru/Pyatnica/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="FridayInternational.ru@Kazakhstan",Friday! International Kazakhstan (576p)
-https://fs.uplink.kz/bolshaya_pyatnica/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="Gorodskoytelekanal.ru@SD",Gorodskoy telekanal (720p)
 https://gtk.tv/hls/gtyar.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Groznyj.ru@SD",Groznyj (720p)
@@ -217,12 +193,8 @@ https://live-3.otcnet.ru/GulliGirl/index.m3u8
 http://88.212.7.14/live/test_home_uhd_tizen/playlist.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="IllusionPlus.ru@SD",Illusion+ (576p)
 http://176.118.197.101/Illuzion+/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="India.ru@SD",India (576p)
-https://fs.uplink.kz/india/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="Istoki.ru@SD",Istoki (1080p)
 https://istoki.tv/live/stream1/playlist.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="Istoriya.ru@SD",Istoriya (576p)
-https://fs.uplink.kz/istoriya/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="Kineko.ru@SD",Kineko (576p)
 http://185.121.1.163:8083/Kineko/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="KlukvaTV.ru@SD",Klukva TV (1080p)
@@ -239,14 +211,10 @@ https://api.alpaca.t62a.com/hls/9110/stream0.m3u8
 http://178.124.179.122:8080/KVN-TV/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="KVNTV.ru@SD",KVN TV (576p)
 https://fs.uplink.kz/kvn_tv/mono.m3u8?token=onlinetv
-#EXTINF:-1 group-title="Россия" tvg-id="LapkiLive.ru@SD",Lapki Live (576p)
-https://fs.uplink.kz/lapki_live/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="Maidan.ru@SD",Maidan (720p)
 https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Mama.ru@SD",Mama (576p)
 http://flussonic.linkintel.ru/mama/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="MatchPlaneta.ru@SD",Match! Planeta (576p)
-https://fs.uplink.kz/match_planeta/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="MatchPremier.ru@SD",Match! Premier (576p)
 http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="MatchStrana.ru@SD",Match! Strana (576p)
@@ -259,8 +227,6 @@ http://45.132.87.69:8080/match/index.m3u8
 http://flussonic.linkintel.ru/match/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="MatchUltra.ru@4K",Match! Ultra (576p)
 http://tv.tuva.ru/machtv/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="MatchUltra.ru@4K",Match! Ultra (576p)
-https://fs.uplink.kz/match/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="MCMTop.ru@SD",MCM Top (576p)
 http://46.32.176.50/mcmtop/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="MiniDisco.ru@SD",Mini Disco (720p) [Geo-blocked]
@@ -272,35 +238,23 @@ http://31.148.5.241/kanal_18/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Mir.ru@SD",Mir (576p)
 http://45.153.24.78/MIR/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Mir.ru@SD",Mir (576p)
-https://fs.uplink.kz/mir/mono.m3u8?token=onlinetv
-#EXTINF:-1 group-title="Россия" tvg-id="Mir.ru@SD",Mir (576p)
 https://tvcdn01.oktv.kz/tv/mir/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Mir.ru@Kazakhstan",Mir Kazakhstan (576p)
 http://tvcdn01.esilnet.kz/tv/mir/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="MirSeriala.ru@SD",Mir Seriala (576p)
 http://176.118.197.101/MirSeriala/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="MMATVcom.ru@SD",MMA-TV.com (576p)
-https://fs.uplink.kz/mma/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="MoskvaDoveriye.ru@SD",Moskva. Doveriye (576p)
 https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Moymir.ru@SD",Moy mir (720p)
 https://moymir.ru/hls/onair.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="MoyaPlaneta.ru@SD",Moya Planeta (576p)
-https://fs.uplink.kz/moya_planeta/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="Mult.ru@SD",Mult (576p)
 http://flussonic.linkintel.ru/Mult/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="Mult.ru@International",Mult International (576p)
-https://fs.uplink.kz/mult/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="Nano.ru@HD",Nano HD (1080p)
 http://185.23.80.23:8080/NANO_HD/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="NashaTema.ru@SD",Nasha Tema (1080p)
 https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="NationalGeographic.ru@SD",National Geographic (1080p)
 http://dtv.vol.net.ua/National_Geographic-HD/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="NationalGeographic.ru@SD",National Geographic (576p)
-https://fs.uplink.kz/nat_geo/mono.m3u8?token=onlinetv
-#EXTINF:-1 group-title="Россия" tvg-id="NationalGeographicWild.ru@SD",National Geographic Wild (576p)
-https://fs.uplink.kz/nat_geo_wild/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="NationalGeographicWild.ru@HD",National Geographic Wild HD
 http://178.76.68.60:7442/50/mpegts
 #EXTINF:-1 group-title="Россия" tvg-id="Nevskiy.ru@SD",Nevskiy (1080p)
@@ -392,7 +346,7 @@ https://live.chechensoft.ru/vainahtv/ngrp:vaynahtv_all/playlist.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Rus.ru@SD",Rus (576p)
 http://31.148.5.241/kanal_21/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Russia1.ru@SD",Russia-1 (1080p)
-http://edge01.cdn.omxx.net/live/ru/ru/unit/rossiya_1_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ru/ru/unit/rossiya_1_hd/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Russia1.ru@SD",Russia-1 (576p)
 http://31.148.5.241/kanal_2/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Russia1.ru@Plus1",Russia-1 +1 (1080p)
@@ -435,16 +389,12 @@ https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
 https://stream.smotrim.ru/hls2/russia_k/playlist_5.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Russkiyroman.ru@SD",Russkiy roman (576p)
 https://vod.tuva.ru/rusroman/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="Rybalkaiokhota.ru@SD",Rybalka i okhota (576p)
-https://fs.uplink.kz/ohota_i_ribalka/index.m3u8?token=onlinetv2
 #EXTINF:-1 group-title="Россия" tvg-id="SanktPeterburg.ru@HD",Sankt-Peterburg HD (720p)
 https://stream.smotrim.ru/hls2/ext_spbtv/playlist_5.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Saphire.ru@SD",Saphire (1080p)
 http://77.232.131.211/Sapfir/manifest.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="ShansonTV.ru@SD",Shanson TV (576p)
 http://catchup.videoline.ru/shanson/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="ShansonTV.ru@SD",Shanson TV (576p)
-https://fs.uplink.kz/shanson/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="ShansonTV.ru@SD",Shanson TV (576p) [Geo-blocked]
 https://streaming.thestream.cyou/live/7009.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Shef.ru@SD",Shef (1080p)
@@ -509,8 +459,6 @@ http://176.118.197.101/CTC/index.m3u8
 http://flussonic.linkintel.ru/sts/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="STS.ru@SD",STS (576p)
 http://tshift-1.telecoma.tv/sts/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="STS.ru@SD",STS (576p)
-https://fs.uplink.kz/sts/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="STS.ru@SD",STS SD (576p)
 http://45.153.24.78/STS/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Subbota.ru@SD",Subbota! (1080p)
@@ -527,8 +475,6 @@ http://109.94.1.3:8080/132/index.m3u8
 http://88.212.15.50/live/svoboda/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Telecafe.ru@SD",Telecafe (576p)
 http://88.212.15.50/live/test_telecafe_tv/playlist.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="Telecafe.ru@SD",Telecafe (576p)
-https://fs.uplink.kz/telecafe/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="TeleDom.ru@SD",TeleDom
 https://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="TheExplorers.ru@SD",The Explorers (1080p)
@@ -547,14 +493,8 @@ http://45.153.24.78/TNT/index.m3u8
 http://176.118.197.101/TNT4/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="TNT4.ru@SD",TNT4 (576p)
 http://flussonic.linkintel.ru/tnt4/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="TNT4International.ru@SD",TNT4 International (576p)
-https://fs.uplink.kz/tnt4/mono.m3u8?token=onlinetv
-#EXTINF:-1 group-title="Россия" tvg-id="TNVPlanet.ru@SD",TNV-Planet (576p)
-https://fs.uplink.kz/tnv/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="TNVTatarstan.ru@SD",TNV-Tatarstan (720p)
 https://user91229.clients-cdnnow.ru/hls/user91229_1.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="Tochkaotryva.ru@SD",Tochka otryva (576p)
-https://fs.uplink.kz/tochka_otriva/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="Tonus.ru@SD",Tonus (576p)
 http://194.143.148.28:8080/Mir24/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Tooku.ru@SD",Tooku (1080p)
@@ -563,8 +503,6 @@ http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
 https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?e=2070278263&s=is_mLq_kjPYLsOJ4qj85tw&scheme=https
 #EXTINF:-1 group-title="Россия" tvg-id="TV21.ru@SD",TV 21 (576p)
 http://178.134.1.158:8081/TVXXI/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="TV21.ru@SD",TV 21 (576p)
-https://fs.uplink.kz/tvxxi/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="TVBRICSRussian.ru@SD",TV BRICS Russian (1080p)
 http://185.23.80.23:8080/TVBRICS/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="TVCentr.ru@SD",TV Centr (576p)
@@ -589,14 +527,10 @@ http://178.124.179.122:8080/TB-3/index.m3u8
 http://flussonic.linkintel.ru/tv-3/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="U.ru@SD",U (576p)
 http://178.134.1.158:8081/U/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="U.ru@SD",U (576p)
-https://fs.uplink.kz/u/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="U.ru@SD",U (720p)
 https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ&scheme=https
 #EXTINF:-1 group-title="Россия" tvg-id="UnknownRussia.ru@HD",Unknown Russia HD (1080p)
 http://185.23.80.23:8080/NeizvestnayaRossia/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="Vgostyakhuskazki.ru@SD",V gostyakh u skazki (576p)
-https://fs.uplink.kz/v_gostyah_u_skazki/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="VelvetGoldenCollection.ru@HD",Velvet. Golden Collection (1080p)
 https://cdn.rostelekom-tv.xyz/live/v804qFZr0QVQ1s9Z.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="VelvetMentovskiyeSerialy.ru@HD",Velvet. Mentovskiye Serialy (1080p)
@@ -613,8 +547,6 @@ https://cdn.rostelekom-tv.xyz/live/2RR44py-yGlIWQIp.m3u8
 https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0d0f81d78600017e02c1/720p.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="VestiFM.ru@HD",Vesti FM (720p)
 https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="vijuExplore.ru@SD",viju Explore (576p)
-https://fs.uplink.kz/viju_explore/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="VitrinaTV.ru@SD",Vitrina TV (720p)
 https://live-11cinema.cdnvideo.ru/11cinema/11cinema/playlist.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="VIVARussia.ru@SD",VIVA Russia
@@ -629,22 +561,14 @@ https://streaming.thestream.cyou/live/7006.m3u8
 https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Vremya.ru@SD",Vremya (576p)
 http://88.212.15.50/live/test_vremya/playlist.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="Vremya.ru@SD",Vremya (576p)
-https://fs.uplink.kz/vremya/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="ZagorodnayaZhizn.ru@SD",Zagorodnaya Zhizn (576p)
 http://185.57.68.33/40/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="",Zhara (576p)
-https://fs.uplink.kz/zhara/mono.m3u8?token=onlinetv
-#EXTINF:-1 group-title="Россия" tvg-id="Zhivi.ru@SD",Zhivi! (576p)
-https://fs.uplink.kz/zhivi/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="Zvezda.ru@SD",Zvezda (1080p)
 http://51.158.144.33:2021/zvezda/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Zvezda.ru@SD",Zvezda (576p)
 http://31.148.5.241/kanal_17/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Zvezda.ru@SD",Zvezda (576p)
 http://flussonic.linkintel.ru/zvezda/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="Zvezda.ru@SD",Zvezda (576p)
-https://fs.uplink.kz/zvezda/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="AISTTV.ru@SD",Аист ТВ (1080p)
 http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="AstrahanRuTV.ru@SD",Астрахань.Ru TV (480p)
@@ -949,7 +873,7 @@ https://stream.rai.ua/rai/stream.m3u8
 #EXTINF:-1 group-title="Украина" tvg-id="Televsesvit.ua@SD",Televsesvit (1080p)
 https://televsesvit.cdn-04.cosmonova.net.ua/hls/televsesvit_ua_hi/index.m3u8
 #EXTINF:-1 group-title="Украина" tvg-id="TET.ua@SD",TET (1080p)
-http://edge01.cdn.omxx.net/live/ua/ua/unit/tet/index.m3u8
+http://edge02.cdn.omxx.net/live/ua/ua/unit/tet/index.m3u8
 #EXTINF:-1 group-title="Украина" tvg-id="TISTV.ua@SD",TIS TV (720p)
 https://cdn10.live-tv.cloud/riood/tisod-abr/riood/tisod720/playlist.m3u8
 #EXTINF:-1 group-title="Украина" tvg-id="TRKIldana.ua@SD",TRK Ildana (720p)
@@ -1140,16 +1064,10 @@ http://flussonic.linkintel.ru/cinema/index.m3u8
 http://88.212.15.50/live/test_dom_kino/playlist.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="Domkino.ru@SD",Dom kino (576p)
 http://185.121.1.163:8083/DomKino/index.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="Domkino.ru@International",Dom kino International (576p)
-https://fs.uplink.kz/dom_kino/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Кино" tvg-id="DomkinoPremium.ru@SD",Dom kino Premium (576p)
 http://88.212.15.50/live/test_dom_kino_premium/playlist.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="DomkinoPremium.ru@HD",Dom kino Premium HD (1080p)
-https://fs.uplink.kz/dom_kino_premium/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Кино" tvg-id="Evrokino.ru@SD",Evrokino (576p)
 http://176.118.197.101/Evrokino/index.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="Evrokino.ru@SD",Evrokino (576p)
-https://fs.uplink.kz/eurokino/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Кино" tvg-id="FilmUALive.ua@SD",FilmUA Live
 https://dash2.antik.sk/live/test_film_life_atktv/playlist.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="FilmUADrama.ua@SD",FilmUADrama
@@ -1179,8 +1097,6 @@ https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="IndiyskoyeKino.ru@SD",Indiyskoye Kino (576p)
 http://188.113.190.12/329/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="IndiyskoyeKino.ru@SD",Indiyskoye Kino (576p)
-https://fs.uplink.kz/indiyskoe_kino/mono.m3u8?token=onlinetv
-#EXTINF:-1 group-title="Кино" tvg-id="IndiyskoyeKino.ru@SD",Indiyskoye Kino (576p)
 http://185.121.1.163:8083/IndiyskoeKino/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="Kino24.ru@SD",Kino 24 (720p)
 http://sirius.greenhosting.ru/Kino24Ru/video.m3u8
@@ -1190,38 +1106,22 @@ http://flussonic.linkintel.ru/kino-tv/index.m3u8
 http://185.121.1.163:8083/KinoTV/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="KinoTV.ru@HD",Kino TV HD (1080p)
 http://176.118.197.101/KinoTvHD/playlist.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="KinoHit.ru@SD",KinoHit (576p)
-https://fs.uplink.kz/kinohit/mono.m3u8?token=onlinetv
-#EXTINF:-1 group-title="Кино" tvg-id="Kinokomedija.ru@SD",Kinokomedija (576p)
-https://fs.uplink.kz/kinokomedia/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Кино" tvg-id="Kinoman.ru@SD",Kinoman (576p)
 http://185.121.1.163:8083/Kinoman/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="Kinomix.ru@SD",Kinomix (576p)
 http://93.170.254.17/Kinomiks/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="Kinomix.ru@SD",Kinomix (576p)
-https://fs.uplink.kz/kinomix/mono.m3u8?token=onlinetv
-#EXTINF:-1 group-title="Кино" tvg-id="Kinomix.ru@SD",Kinomix (576p)
 http://185.121.1.163:8083/Kinomiks/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="Kinopremyera.ru@HD",Kinopremyera (1080p)
 http://185.121.1.163:8083/Kinopremyera/index.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="Kinopremyera.ru@HD",Kinopremyera HD (1080p)
-https://fs.uplink.kz/kinopremiera_hd/mono.m3u8?token=onlinetv
-#EXTINF:-1 group-title="Кино" tvg-id="Kinosemja.ru@SD",Kinosemja (576p)
-https://fs.uplink.kz/kinosemya/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Кино" tvg-id="Kinosemja.ru@SD",Kinosemja (576p)
 http://185.121.1.163:8083/Kinosemya/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="Kinoseriya.ru@SD",Kinoseriya (576p)
 https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
-#EXTINF:-1 group-title="Кино" tvg-id="Kinosvidanie.ru@SD",Kinosvidanie (576p)
-https://fs.uplink.kz/kinosvidanie/mono.m3u8?token=onlinetv
-#EXTINF:-1 group-title="Кино" tvg-id="Kinouzhas.ru@SD",Kinouzhas (576p)
-https://fs.uplink.kz/kinouzhas/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Кино" tvg-id="Kinouzhas.ru@SD",Kinouzhas (576p)
 http://185.121.1.163:8083/Kinouzhas/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="MosfilmGoldCollection.ru@SD",Mosfilm Gold Collection (576p)
 http://31.222.235.15/mosfilm/index.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="MosfilmGoldCollection.ru@SD",Mosfilm Gold Collection (576p)
-https://fs.uplink.kz/mosfilm/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Кино" tvg-id="MosfilmGoldCollection.ru@SD",Mosfilm Gold Collection (576p)
 http://185.121.1.163:8083/Mosfilm/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="NasheNovoeKino.ru@SD",Nashe Novoe Kino (576p)
@@ -1255,15 +1155,9 @@ http://138.201.201.47/playlist.php?id=viasat_comedy
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://138.201.201.47/playlist.php?id=viasat_world
 #EXTINF:-1 group-title="Кино" tvg-id="vijuTV1000.ru@SD",viju TV1000 (576p)
-https://fs.uplink.kz/viju_tv1000/mono.m3u8?token=onlinetv
-#EXTINF:-1 group-title="Кино" tvg-id="vijuTV1000.ru@SD",viju TV1000 (576p)
 http://185.121.1.163:8083/TV1000/index.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="vijuTV1000action.ru@SD",viju TV1000 action (576p)
-https://fs.uplink.kz/viju_tv1000_action/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Кино" tvg-id="vijuTV1000action.ru@HD",viju TV1000 action HD (1080p)
-http://edge01.cdn.omxx.net/live/ru/ru/unit/tv1000_action_hd/index.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="vijuTV1000russkoe.ru@SD",viju TV1000 russkoe (576p)
-https://fs.uplink.kz/viju_tv1000_russkoe/mono.m3u8?token=onlinetv
+http://edge02.cdn.omxx.net/live/ru/ru/unit/tv1000_action_hd/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="vijuTV1000russkoe.ru@SD",viju TV1000 russkoe (576p)
 http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="KinoTV.ru@SD",КИНОТВ (576p)
@@ -1284,26 +1178,14 @@ https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8
 https://cdn.universmotri.ru/live/smil:mbr.smil/playlist.m3u8
 #EXTINF:-1 group-title="Познавательные" tvg-id="vijuHistory.ru@SD",viju History (576p)
 http://178.124.179.122:8080/HistoryHD/index.m3u8
-#EXTINF:-1 group-title="Познавательные" tvg-id="vijuHistory.ru@SD",viju History (576p)
-https://fs.uplink.kz/viju_history/mono.m3u8?token=onlinetv
-#EXTINF:-1 group-title="Познавательные" tvg-id="vijuNature.ru@SD",viju Nature (576p)
-https://fs.uplink.kz/viju_nature/mono.m3u8?token=onlinetv
-#EXTINF:-1 group-title="Познавательные" tvg-id="Zoopark.ru@SD",Zoopark (576p)
-https://fs.uplink.kz/zoopark/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Спорт" tvg-id="5Sport.il@SD",5Sport
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Спорт" tvg-id="5Sport4K.il@SD",5Sport 4K (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Спорт" tvg-id="ExtremeSportsChannel.ru@SD",Extreme Sports Channel (576p)
 http://46.32.176.50/extremesport/index.m3u8
-#EXTINF:-1 group-title="Спорт" tvg-id="ExtremeSportsChannel.ru@SD",Extreme Sports Channel (576p)
-https://fs.uplink.kz/extreme_sports/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Спорт" tvg-id="KHL.ru@SD",KHL (576p)
 http://176.118.197.101/KHL/index.m3u8
-#EXTINF:-1 group-title="Спорт" tvg-id="KHL.ru@SD",KHL (576p)
-https://fs.uplink.kz/telekanal_khl/mono.m3u8?token=onlinetv
-#EXTINF:-1 group-title="Спорт" tvg-id="KHLPrime.ru@SD",KHL Prime (1080p)
-https://fs.uplink.kz/khl_prime/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Спорт" tvg-id="MaincastSport.ua@SD",Maincast Sport
 srt://87.245.216.208:5001
 #EXTINF:-1 group-title="Спорт" tvg-id="MEGOGOSport.ua@SD",MEGOGO Sport
@@ -1314,8 +1196,6 @@ https://live-3.otcnet.ru/sportivny/index.m3u8
 https://cdn15.live-tv.cloud/suspilne/sport-abr/playlist.m3u8
 #EXTINF:-1 group-title="Спорт" tvg-id="vijuPlusSport.ru@SD",viju+ Sport (576p)
 http://31.148.5.241/Viasat_Sport/index.m3u8
-#EXTINF:-1 group-title="Спорт" tvg-id="vijuPlusSport.ru@SD",viju+ Sport (576p)
-https://fs.uplink.kz/viju_sport/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Спорт" tvg-id="AstrahanRuSport.ru@SD",Астрахань.Ru Sport (720p)
 https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
 #EXTINF:-1 group-title="Музыка" tvg-id="1HDMusicTelevision.ru@HD",1HD Music Television (1080p)
@@ -1340,11 +1220,7 @@ http://46.32.176.50/muztv/index.m3u8
 #EXTINF:-1 group-title="Музыка" tvg-id="MuzTV.ru@SD",Muz-TV (576p)
 http://185.71.81.6:8080/20/index.m3u8
 #EXTINF:-1 group-title="Музыка" tvg-id="MuzTV.ru@SD",Muz-TV (576p)
-https://fs.uplink.kz/muz_tv/mono.m3u8?token=onlinetv
-#EXTINF:-1 group-title="Музыка" tvg-id="MuzTV.ru@SD",Muz-TV (576p)
 http://185.121.1.163:8083/MUZTV/index.m3u8
-#EXTINF:-1 group-title="Музыка" tvg-id="Muzhskoekino.ru@SD",Muzhskoe kino (576p)
-https://fs.uplink.kz/muzhskoe_kino/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Музыка" tvg-id="Muzhskoekino.ru@SD",Muzhskoe kino (576p)
 http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
 #EXTINF:-1 group-title="Музыка" tvg-id="Muzhskoy.ru@HD",Muzhskoy HD (1080p)
@@ -1376,8 +1252,6 @@ https://live.antenna-tv.com/detskoe/index.m3u8
 https://ext.cdn.nashnet.tv/228.0.0.172/index.m3u8
 #EXTINF:-1 group-title="Детские" tvg-id="Junior.il@SD",Junior (720p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="Детские" tvg-id="Multilandia.ru@SD",Multilandia (576p)
-https://fs.uplink.kz/multilandia/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Детские" tvg-id="ShoppingLive.ru@SD",Shopping Live (576p) [Not 24/7]
 http://serv30.vintera.tv:8081/shoppinglive/shoppinglive_stream/playlist.m3u8
 #EXTINF:-1 group-title="Детские" tvg-id="ShoppingLive.ru@SD",Shopping Live (720p)
@@ -1402,8 +1276,6 @@ https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
 http://89.104.114.24:8080/art/index.m3u8
 #EXTINF:-1 group-title="Новости" tvg-id="ART.ru@SD",ART (576p)
 http://185.23.80.23:8080/ART/index.m3u8
-#EXTINF:-1 group-title="Новости" tvg-id="Avto24.ru@SD",Avto24 (576p)
-https://fs.uplink.kz/avto24/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Новости" tvg-id="Avto24.ru@SD",Avto24 (576p)
 http://185.121.1.163:8083/Avto24/index.m3u8
 #EXTINF:-1 group-title="Новости" tvg-id="BamBarBiaTV.ua@SD",BamBarBia TV (720p) [Not 24/7]
@@ -1442,8 +1314,6 @@ http://dmi3y-tv.online/hls/zabava/region/MAYK/CH_MAYKOP.m3u8
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 #EXTINF:-1 group-title="Новости" tvg-id="Moskva24.ru@SD",Moskva 24 (1080p)
 https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58
-#EXTINF:-1 group-title="Новости" tvg-id="Moskva24.ru@SD",Moskva 24 (576p)
-https://fs.uplink.kz/moskva24/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Новости" tvg-id="Moskva24.ru@SD",Moskva 24 (576p)
 https://stream.smotrim.ru/hls2/moscow_24/playlist_3.m3u8
 #EXTINF:-1 group-title="Новости" tvg-id="Moskva24.ru@SD",Moskva 24 (720p)
@@ -1502,12 +1372,8 @@ https://stream.smotrim.ru/hls2/russia24_hd/playlist_5.m3u8
 http://serv30.vintera.tv:8081/sochi/sochi_stream/playlist.m3u8
 #EXTINF:-1 group-title="Новости" tvg-id="STARTAir.ru@SD",START Air (1080p)
 http://176.118.197.101/START_AIR/index.m3u8
-#EXTINF:-1 group-title="Новости" tvg-id="STARTWorld.ru@SD",START World (576p)
-https://fs.uplink.kz/start_world/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Новости" tvg-id="T24.ru@SD",T24 (576p)
 http://178.134.1.158:8081/t24/index.m3u8
-#EXTINF:-1 group-title="Новости" tvg-id="T24.ru@SD",T24 (576p)
-https://fs.uplink.kz/tehno_24/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Новости" tvg-id="Zvezda.ru@HD",Zvezda HD (1080p) [Not 24/7]
 https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8
 #EXTINF:-1 group-title="Новости" tvg-id="Aris24.ru@SD",Арис 24 (720p) [Not 24/7]
