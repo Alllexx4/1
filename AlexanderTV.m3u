@@ -82,11 +82,11 @@ http://185.121.1.163:8083/Bollywood/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Bollywood.ru@HD",Bollywood HD (576p)
 http://176.118.197.101/Bollywood_HD/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="BRIDGE.ru@SD",BRIDGE (576p)
+http://58.147.140.106:8000/play/a0hw/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-id="BRIDGE.ru@SD",BRIDGE (576p)
 http://178.134.1.158:8081/BRIDGE/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="BRIDGE.ru@SD",BRIDGE (576p)
 http://194.143.148.28:8080/RT_DOC/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="BRIDGE.ru@SD",BRIDGE (576p)
-http://58.147.140.106:8000/play/a0hw/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="BRIDGEJazz.ru@SD",BRIDGE Jazz (720p) [Geo-blocked]
 https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0a0390affe00013a80aa/720p.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="BRIDGERap.ru@SD",BRIDGE Rap (720p) [Geo-blocked]
@@ -116,7 +116,7 @@ https://streaming.thestream.cyou/live/7004.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Channel4.ru@SD",Channel 4 (1080p)
 https://river-3-370.rtbcdn.ru/stream/genetta-316.m9.rutube.ru/60Ro5OWl7WWOswbVMQlqFw/1795975765/c6f66b644424c117f41e48062719ceed/576p_stream.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Channel4.ru@SD",Channel 4 (576p)
-http://tele2dvrnat01-02.cdnvideo.ru:80/stream/NAT_EKB1/hls/1024x576@2024/playlist.m3u8
+http://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_EKB1/hls/1024x576@2024/playlist.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Channel5International.ru@SD",Channel 5 International (576i)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8
@@ -143,10 +143,6 @@ http://178.217.49.7/1/index.m3u8
 https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="ChannelOne.ru@Europa",Channel One Europa (480p)
 https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="ChannelOne.ru@HD",Channel One HD (720p)
-https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
-#EXTINF:-1 group-title="Россия" tvg-id="ChannelOne.ru@HD",Channel One HD (720p) [Geo-blocked]
-http://94.250.255.172/ptv/vitrina/ch.php?id=aHR0cHM6Ly9tZWRpYS5tZWRpYXZpdHJpbmEucnUvYmFsYW5jZXIvdjMvMXR2LzF0dmNoL3N0cmVhbXMuanNvbg
 #EXTINF:-1 group-title="Россия" tvg-id="DetvoraPlus.ru@HD",Detvora+ (1080p)
 https://cdn.rostelekom-tv.xyz/live/WAYU4PTJ_VVz4wAQ.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Dorama.ru@SD",Dorama (576p)
@@ -604,7 +600,7 @@ https://atr-live.cdn-01.cosmonova.net.ua/hls/atr_ua_hi/index.m3u8
 https://avers.pp.ua/hls/efir.m3u8
 #EXTINF:-1 group-title="Украина" tvg-id="AvtoradioUkraine.ua@SD",Avtoradio Ukraine
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://138.201.201.47//playlist.php?id=avtoradio_fm
+http://138.201.201.47/playlist.php?id=avtoradio_fm
 #EXTINF:-1 group-title="Украина" tvg-id="BlackSeaTV.ua@SD",Black Sea TV
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.0.136/index.m3u8
@@ -709,7 +705,7 @@ https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8
 http://194.213.121.1:4321/udp/228.0.3.61:1234
 #EXTINF:-1 group-title="Украина" tvg-id="PravdaTUTLviv.ua@SD",PravdaTUT Lviv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://138.201.201.47//playlist.php?id=pravda_lviv
+http://138.201.201.47/playlist.php?id=pravda_lviv
 #EXTINF:-1 group-title="Украина" tvg-id="PTV.ua@SD",PTV (720p)
 https://cdn15.live-tv.cloud/ua_infinitas_tv/hrpl-abr/playlist.m3u8
 #EXTINF:-1 group-title="Украина" tvg-id="RadaTV.ua@SD",Rada TV (720p)
@@ -888,7 +884,7 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/erez_nehederet/live.livx/pl
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/fomo/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Израиль" tvg-id="Foody.il@SD",Foody (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/foody/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="Израиль" tvg-id="FreeTVComedy.il@SD",FreeTV Comedy
+#EXTINF:-1 group-title="Израиль" tvg-id="FreeTVComedy.il@SD",FreeTV Comedy (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_comedy/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Израиль" tvg-id="FreeTVComedy2.il@SD",FreeTV Comedy 2
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/comedy_2_channel/live.livx/playlist.m3u8
@@ -898,7 +894,7 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_doco/live.livx/playl
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_drama/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Израиль" tvg-id="FreeTVFood.il@SD",FreeTV Food
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_cooking/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="Израиль" tvg-id="FreeTVLifestyle.il@SD",FreeTV Lifestyle
+#EXTINF:-1 group-title="Израиль" tvg-id="FreeTVLifestyle.il@SD",FreeTV Lifestyle (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_lifestyle/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Израиль" tvg-id="FreeTVSeriesGlobal.il@SD",FreeTV Series Global
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_global/live.livx/playlist.m3u8
@@ -988,15 +984,15 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10/live.livx/pl
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_action/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="FreeTVMoviesComedy.il@SD",FreeTV Movies Comedy
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_comedy/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="FreeTVMoviesDrama.il@SD",FreeTV Movies Drama
+#EXTINF:-1 group-title="Кино" tvg-id="FreeTVMoviesDrama.il@SD",FreeTV Movies Drama (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_drama/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="FreeTVMoviesFamily.il@SD",FreeTV Movies Family
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_family/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="FreeTVMoviesFeelGood.il@SD",FreeTV Movies Feel Good
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="FreeTVMoviesHorror.il@SD",FreeTV Movies Horror
+#EXTINF:-1 group-title="Кино" tvg-id="FreeTVMoviesHorror.il@SD",FreeTV Movies Horror (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_horror/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="FreeTVMoviesIsraeli.il@SD",FreeTV Movies Israeli
+#EXTINF:-1 group-title="Кино" tvg-id="FreeTVMoviesIsraeli.il@SD",FreeTV Movies Israeli (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_israeli_movies/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="FreeTVMoviesRomantic.il@SD",FreeTV Movies Romantic
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_romance/live.livx/playlist.m3u8
@@ -1005,9 +1001,9 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_thriller/live.l
 #EXTINF:-1 group-title="Кино" tvg-id="HorosheeKino.ru@SD",Horoshee Kino (720p)
 https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="IndiyskoyeKino.ru@SD",Indiyskoye Kino (576p)
-http://188.113.190.12/329/index.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="IndiyskoyeKino.ru@SD",Indiyskoye Kino (576p)
 http://185.121.1.163:8083/IndiyskoeKino/index.m3u8
+#EXTINF:-1 group-title="Кино" tvg-id="IndiyskoyeKino.ru@SD",Indiyskoye Kino (576p)
+http://188.113.190.12/329/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="Kino24.ru@SD",Kino 24 (720p)
 http://sirius.greenhosting.ru/Kino24Ru/video.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="KinoTV.ru@SD",Kino TV (576p)
@@ -1110,7 +1106,7 @@ https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff09f290affe00013a80a9/720p.m3u8
 http://dancehits80.denvs.ru:8080/index.m3u8
 #EXTINF:-1 group-title="Музыка" tvg-id="FONMusic.ru@SD",FON Music (576p)
 http://185.121.1.163:8083/THTMusic/index.m3u8
-#EXTINF:-1 group-title="Музыка" tvg-id="FreeTVMusic.il@SD",FreeTV Music
+#EXTINF:-1 group-title="Музыка" tvg-id="FreeTVMusic.il@SD",FreeTV Music (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/music_channel/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Музыка" tvg-id="MegogoMusic.ua@SD",Megogo Music
 #EXTVLCOPT:http-user-agent=curl/8.16.0
@@ -1237,9 +1233,9 @@ https://live-evg10.tv360.bitel.com.pe/bitel/rt/playlist.m3u8
 #EXTINF:-1 group-title="Новости" tvg-id="RT.ru@HD",RT HD (1080p)
 http://31.148.48.15/RT_HD/index.m3u8
 #EXTINF:-1 group-title="Новости" tvg-id="RT.ru@HD",RT HD (1080p)
-https://wisewatchoott.wiseplayout.com/RT/master.m3u8
-#EXTINF:-1 group-title="Новости" tvg-id="RT.ru@HD",RT HD (1080p)
 http://186.33.57.100:8000/play/a2sl/index.m3u8
+#EXTINF:-1 group-title="Новости" tvg-id="RT.ru@HD",RT HD (1080p)
+https://wisewatchoott.wiseplayout.com/RT/master.m3u8
 #EXTINF:-1 group-title="Новости" tvg-id="RTGint.ru@SD",RTG int.
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a0bw
