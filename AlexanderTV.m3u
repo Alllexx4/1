@@ -145,6 +145,8 @@ https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3
 https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="DetvoraPlus.ru@HD",Detvora+ (1080p)
 https://cdn.rostelekom-tv.xyz/live/WAYU4PTJ_VVz4wAQ.m3u8
+#EXTINF:-1 group-title="Россия" tvg-id="DiscoveryChannel.ru@SD",Discovery Channel (1080p)
+http://217.113.17.129/Discovery/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Dorama.ru@SD",Dorama (576p)
 https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Россия" tvg-id="DumaTV.ru@SD",Duma TV (720p)
@@ -411,6 +413,8 @@ http://88.212.15.50/live/test_telecafe_tv/playlist.m3u8
 https://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="TheExplorers.ru@SD",The Explorers (1080p)
 https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8
+#EXTINF:-1 group-title="Россия" tvg-id="TLC.ru@SD",TLC (1080p)
+http://217.113.17.129/Tlc/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="TNT.ru@SD",TNT (576p)
 http://176.118.197.101/THT/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="TNT.ru@SD",TNT (576p)
