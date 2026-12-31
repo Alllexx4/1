@@ -225,6 +225,8 @@ http://178.76.68.60:7442/50/mpegts
 https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Nostalgia.ru@SD",Nostalgia (576p)
 http://176.118.197.101/Nostalgiya/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-id="Novogodni.ru@SD",Novogodni (1080p)
+http://200.234.100.204:8791/channel.m3u
 #EXTINF:-1 group-title="Россия" tvg-id="NovorossiyaTV.ru@SD",Novorossiya TV (1080p) [Geo-blocked]
 http://31.131.139.253:9002/novoros/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="NST.ru@SD",NST (576p)
@@ -1055,6 +1057,8 @@ http://138.201.201.47/playlist.php?id=viasat_action
 #EXTINF:-1 group-title="Кино" tvg-id="ViasatKinoComedy.ua@SD",Viasat Kino Comedy
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://138.201.201.47/playlist.php?id=viasat_comedy
+#EXTINF:-1 group-title="Кино" tvg-id="ViasatKino.ua@Romania",Viasat Kino Romania (576i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444189
 #EXTINF:-1 group-title="Кино" tvg-id="ViasatKinoWorld.ua@SD",Viasat Kino World
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://138.201.201.47/playlist.php?id=viasat_world
