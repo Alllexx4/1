@@ -636,6 +636,8 @@ https://dash2.antik.sk/live/test_espresso/playlist.m3u8
 https://stream.uagit.tv/gittv.m3u8
 #EXTINF:-1 group-title="Украина" tvg-id="HappyRadioTV.ua@HD",Happy Radio TV (1080p)
 https://tv.mediacp.eu:8081/happyradio/index.m3u8
+#EXTINF:-1 group-title="Украина" tvg-id="HappyRadioTV.ua@HD",Happy Radio TV (1080p)
+https://tv.happyradio.fm/live/index.m3u8
 #EXTINF:-1 group-title="Украина" tvg-id="HollywoodUkraine.ua@SD",Hollywood Ukraine (576p)
 http://dtv.vol.net.ua/Hollywood-HD/index.m3u8
 #EXTINF:-1 group-title="Украина" tvg-id="IUAtv.ua@SD",I-UA.tv (1080p)
@@ -1094,6 +1096,8 @@ http://176.118.197.101/KHL/index.m3u8
 srt://87.245.216.208:5001
 #EXTINF:-1 group-title="Спорт" tvg-id="MEGOGOSport.ua@SD",MEGOGO Sport
 http://194.213.121.1:4321/udp/228.0.0.19:1234
+#EXTINF:-1 group-title="Спорт" tvg-id="SetantaSports1.ru@SD",Setanta Sports 1
+http://45.195.139.56:8000/playlist.m3u8
 #EXTINF:-1 group-title="Спорт" tvg-id="Sportivnyy.ru@SD",Sportivnyy (1080p)
 https://live-3.otcnet.ru/sportivny/index.m3u8
 #EXTINF:-1 group-title="Спорт" tvg-id="SuspilneSport.ua@SD",Suspilne. Sport [Geo-blocked]
@@ -1147,15 +1151,25 @@ https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/a_plus/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Детские" tvg-id="ANTENNAKids.ru@HD",ANTENNA Kids
 https://live.antenna-tv.com/detskoe/index.m3u8
+#EXTINF:-1 group-title="Детские" tvg-id="DisneyChannel.il@SD",Disney Channel
+http://bethoven.af-stream.com:8080/s/jus4m2r6/yes-disney-il-hd/video.m3u8
+#EXTINF:-1 group-title="Детские" tvg-id="DisneyJunior.il@SD",Disney Junior
+http://bethoven.af-stream.com:8080/s/jus4m2r6/disney-jr-il/video.m3u8
 #EXTINF:-1 group-title="Детские" tvg-id="HopeChannelUkraine.ua@SD",Hope Channel Ukraine
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.0.172/index.m3u8
 #EXTINF:-1 group-title="Детские" tvg-id="Junior.il@SD",Junior (720p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Детские" tvg-id="NickJr.il@SD",Nick Jr.
+http://bethoven.af-stream.com:8080/s/jus4m2r6/nick-jr-il/video.m3u8
+#EXTINF:-1 group-title="Детские" tvg-id="Nickelodeon.il@SD",Nickelodeon
+http://bethoven.af-stream.com:8080/s/jus4m2r6/yes-nickelodeon-il/video.m3u8
 #EXTINF:-1 group-title="Детские" tvg-id="ShoppingLive.ru@SD",Shopping Live (576p) [Not 24/7]
 http://serv30.vintera.tv:8081/shoppinglive/shoppinglive_stream/playlist.m3u8
 #EXTINF:-1 group-title="Детские" tvg-id="ShoppingLive.ru@SD",Shopping Live (720p)
 https://nonmirya7cc.a.trbcdn.net/livemaster/tzrz5_sazlypl5ot.smil/playlist.m3u8
+#EXTINF:-1 group-title="Детские" tvg-id="TeenNick.il@SD",TeenNick
+http://bethoven.af-stream.com:8080/s/jus4m2r6/teennick-il/video.m3u8
 #EXTINF:-1 group-title="Детские" tvg-id="TiJi.ru@SD",TiJi (576p)
 https://live-3.otcnet.ru/Tiji/index.m3u8
 #EXTINF:-1 group-title="Новости" tvg-id="100NEWS.ua@SD",100% News (576p)
